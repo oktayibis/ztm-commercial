@@ -41,6 +41,7 @@
     ]
   },
   "resolutions": {
-    "**/react-dev-utils/cross-spawn": "7.1.2"
+    "**/react-dev-utils/cross-spawn": "7.1.2",
+    "**/selfsigned/node-forge": "^1.4.5"
   }
 }
